@@ -13,11 +13,10 @@ with the same `select_action` / `reset` surface; CI does not install LeRobot.
 ## Install
 
 ```bash
-pip install git+https://github.com/fitzyracing1/robot-tokens-lerobot.git@feat/initial
+pip install git+https://github.com/fitzyracing1/robot-tokens-lerobot
 ```
 
-Until the implementation PR is merged, install from the `feat/initial` branch
-as shown. Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens).
+Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens) from that repo's `main` branch.
 
 ## Usage
 
